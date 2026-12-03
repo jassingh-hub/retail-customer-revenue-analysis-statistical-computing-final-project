@@ -462,15 +462,6 @@ and profitable revenue growth.
 - Executive Communication
 - Data-Driven Decision-Making
 
-## Project Deliverables
-
-| Deliverable | Description |
-|---|---|
-| [Jupyter Notebook](2026_bana4063_finalproject_jassingh.ipynb) | Complete Python analysis |
-| [HTML Report](retail_revenue_analysis.html) | Detailed analytical report |
-| [Executive Presentation](presentation/Regork_Executive_Presentation.pdf) | Business findings and recommendations |
-| [PowerPoint Presentation](presentation/Regork_Executive_Presentation.pptx) | Executive presentation with speaker notes |
-| [Visualizations](visualizations/) | Supporting analytical charts |
 
 ## Reproducing the Analysis
 
