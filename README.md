@@ -113,7 +113,7 @@ validated following the joins to ensure data integrity.
 
 ### 1. Revenue by Customer Age Group
 
-![Total Revenue by Customer Age Group](visualizations/Total%20revenue%20by%20customer%20age%20group.webp)
+![Total Revenue by Customer Age Group](Visualizations/Total%20revenue%20by%20customer%20age%20group.png)
 
 Customers aged 45–54 generate the highest total revenue,
 at approximately $971,822, followed by customers aged
