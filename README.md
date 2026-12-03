@@ -112,8 +112,7 @@ validated following the joins to ensure data integrity.
 ## Exploratory Data Analysis & Key Findings
 
 ### 1. Revenue by Customer Age Group
-
-![Total Revenue by Customer Age Group](Visualizations/Total%20revenue%20by%20customer%20age%20group.png)
+<img width="1176" height="526" alt="image" src="https://github.com/user-attachments/assets/a6351fe6-c5ce-46c9-9ff3-190bb3a5c03c" />
 
 Customers aged 45–54 generate the highest total revenue,
 at approximately $971,822, followed by customers aged
@@ -130,7 +129,8 @@ customer engagement opportunity.
 
 ### 2. Average Revenue per Household
 
-![Average Revenue per Household by Age](visualizations/Average%20revenue%20per%20household%20by%20age.webp)
+<img width="1169" height="537" alt="Average revenue per household by age" src="https://github.com/user-attachments/assets/4fcd781e-d909-440d-8ec3-1dac5009f59a" />
+
 
 Customers aged 35–44 generate the highest average revenue
 per household at approximately $3,734.
@@ -151,7 +151,8 @@ customer engagement.
 
 ### 3. Purchasing Behavior by Household Income
 
-![Average Basket Value by Household Income](visualizations/Average%20basket%20value%20by%20household%20income.webp)
+<img width="1169" height="645" alt="Average basket value by household income" src="https://github.com/user-attachments/assets/c103c420-cd29-46de-ac2c-9d11f1d43c8c" />
+
 
 Households earning between $150,000 and $174,999
 record the highest average basket value at $52.18.
@@ -170,7 +171,8 @@ be interpreted cautiously.
 
 ### 4. Customer Spending vs. Shopping Frequency
 
-![Customer Spending vs Shopping Frequency](visualizations/Customer%20spending%20vs.%20Shopping%20frequency.webp)
+<img width="1189" height="645" alt="Customer spending vs  Shopping frequency" src="https://github.com/user-attachments/assets/e19916ca-61fe-46ec-b72e-4cc0977c152a" />
+
 
 The customer segmentation analysis identifies
 customers aged 25–34 as a promising growth opportunity.
@@ -218,7 +220,8 @@ this segment in a controlled marketing pilot.
 
 ### 5. Product Department Revenue Performance
 
-![Top 10 Product Departments by Revenue](visualizations/Top%2010%20product%20departments%20by%20revenue.webp)
+<img width="1176" height="580" alt="Top 10 product departments by revenue" src="https://github.com/user-attachments/assets/aea63186-a137-4d23-92ed-6987e01b8ace" />
+
 
 The Grocery department generates approximately
 $2.32 million in revenue, accounting for 50.40%
@@ -239,7 +242,8 @@ engagement strategies.
 
 ### 6. Department Spending by Customer Age
 
-![Average Department Spending by Customer Age](visualizations/Average%20department%20spending%20by%20customer%20age.webp)
+<img width="1179" height="530" alt="Average department spending by customer age" src="https://github.com/user-attachments/assets/a93428e9-2e23-4146-bbc8-d182d9831ad4" />
+
 
 The heatmap evaluates average department spending
 per household across customer age groups.
@@ -258,7 +262,8 @@ developing targeted promotional campaigns.
 
 ### 7. Department Spending Gap Analysis
 
-![Department Spending Gaps](visualizations/Department%20spending%20gaps%20ages%2025-34%20vs%2035-44.webp)
+<img width="1185" height="542" alt="Department spending gaps ages 25-34 vs 35-44" src="https://github.com/user-attachments/assets/b17cc59b-27b8-4d66-804c-408625199661" />
+
 
 Customers aged 25–34 were compared against
 customers aged 35–44, the highest-revenue
@@ -296,7 +301,8 @@ opportunity but does not establish unmet demand.
 
 ### 8. Revenue Growth Scenario Modeling
 
-![Potential Revenue from Increased Shopping Frequency](visualizations/Potential%20revenue%20from%20increased%20shopping%20frequency.webp)
+<img width="1186" height="541" alt="Potential revenue from increased shopping frequency" src="https://github.com/user-attachments/assets/74f4bc0a-5d27-4ac6-937c-3424a4ed60a7" />
+
 
 Financial scenarios were developed to estimate
 the potential revenue impact of increased
@@ -460,7 +466,7 @@ and profitable revenue growth.
 
 | Deliverable | Description |
 |---|---|
-| [Jupyter Notebook](retail_revenue_analysis.ipynb) | Complete Python analysis |
+| [Jupyter Notebook](2026_bana4063_finalproject_jassingh.ipynb) | Complete Python analysis |
 | [HTML Report](retail_revenue_analysis.html) | Detailed analytical report |
 | [Executive Presentation](presentation/Regork_Executive_Presentation.pdf) | Business findings and recommendations |
 | [PowerPoint Presentation](presentation/Regork_Executive_Presentation.pptx) | Executive presentation with speaker notes |
